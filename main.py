@@ -10,7 +10,7 @@ You need: a glass bottle, 25 ml perfumer's alcohol, essential oils.
 3. Add the base: 6 drops patchouli, 4 drops vetiver, 5 drops vanilla,
    4 drops white musk fragrance oil.
 4. Pour in the alcohol, cap, and shake for 30 seconds.
-5. Rest it in a dark cupboard for 7 days, shaking once a day. The citrus
+5. Rest it in a dark cupboard for 10 days, shaking once a day. The citrus
    softens and the rose takes over, which is the point.
 6. Spray once on skin; patch-test first and keep it off broken skin.
 
