@@ -15,7 +15,7 @@ You need: a glass bottle, 25 ml perfumer's alcohol, essential oils.
 6. Spray once on skin; patch-test first and keep it off broken skin.
 
 Bright orange first, rose and lychee in the middle, and a clean
-patchouli-vanilla dry-down that lasts about four hours.
+patchouli-vanilla dry-down that lasts about five hours.
 """
 
 
